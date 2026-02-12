@@ -1,6 +1,6 @@
 ### 📊Viewing and Downloading Logs
 
-No database setup is required. All conversations are automatically appended to `chatlog.csv` inside the file tree.
+No database setup is required. All conversations are automatically appended to `chatlog.csv` inside the file tree on Replit.
 
 **To Access Data:**
 * Open the file directly inside the Replit editor.
