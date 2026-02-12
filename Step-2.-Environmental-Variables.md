@@ -1,4 +1,4 @@
-## Section 2: Environmental Variables
+## Step 2: Environmental Variables
 ### 🔑 Environment Variables (Required)
 
 This project requires an OpenAI API key to run. The API key allows the chatbot to send messages to the OpenAI model.
