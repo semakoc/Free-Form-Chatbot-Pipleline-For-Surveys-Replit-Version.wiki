@@ -1,4 +1,4 @@
-## Section 1: Web App Deployment
+## Step 1: Web App Deployment
 ### 🚀 Running the Project on Replit
 
 This project is designed to work out of the box on Replit.
