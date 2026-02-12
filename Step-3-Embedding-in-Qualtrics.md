@@ -30,7 +30,7 @@ The chatbot can also receive a stimuli through the URL parameter `stimuli`.
 
 Important: Qualtrics will assign that stimuli question an internal ID like QID116. You will use that ID in the iframe code.
 
-### Step 3.3:Find the stimuli question ID (the “QID”)
+### Step 3.3: Find the stimuli question ID (the “QID”)
 You need the Qualtrics Question ID for the question that contains the stimuli text.
 Common ways to find it:
 * In the survey editor, click the stimuli question and look for its question ID (often visible in the question settings or the browser address bar URL).
@@ -38,7 +38,7 @@ Common ways to find it:
 
 Once you find it, you will replace QID116 in the example code with your stimuli question’s actual ID.
 
-### Step 3.4:Get your Replit URL (what the iframe points to)
+### Step 3.4: Get your Replit URL (what the iframe points to)
 Your iframe must point to the public web URL of your running Replit app.
 1. Open your Replit project.
 2. Click **Run**.
