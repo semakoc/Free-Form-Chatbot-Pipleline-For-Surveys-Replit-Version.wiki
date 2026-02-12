@@ -1,11 +1,11 @@
-## Section 4: Embedding in Qualtrics
+## Step 3: Embedding in Qualtrics
 ### 🧩 Embedding in Qualtrics
 
 You can embed the chatbot in a Qualtrics survey using an iframe. Qualtrics will display the chatbot, while the chatbot itself runs on Replit.
 
 To connect survey metadata (like participant ID and response ID) to your chat logs, Qualtrics passes values into the chatbot through the iframe URL.
 
-### Step 1: Create the Qualtrics feilds (particpant_id and response_id)
+### Step 3.1: Create the Qualtrics feilds (particpant_id and response_id)
 Qualtrics needs values to send into the chatbot. The simplest way is to use Embedded Data.
 
 1. In Qualtrics, open your survey.
@@ -23,14 +23,14 @@ Notes:
    * If you do not have a participant ID source, you can still run the chatbot using only response_id.
    * The field names matter because the chatbot expects these parameter names.
 
-### Step 2: Put the stimuli text in a question
+### Step 3.2: Put the stimuli text in a question
 The chatbot can also receive a stimuli through the URL parameter `stimuli`.
 1. Add a question that contains the stimuli content (many people use Descriptive Text).
 2. This “stimuli question” should appear before the chatbot question, so participants see the stimuli first.
 
 Important: Qualtrics will assign that stimuli question an internal ID like QID116. You will use that ID in the iframe code.
 
-### Step 3:Find the stimuli question ID (the “QID”)
+### Step 3.3:Find the stimuli question ID (the “QID”)
 You need the Qualtrics Question ID for the question that contains the stimuli text.
 Common ways to find it:
 * In the survey editor, click the stimuli question and look for its question ID (often visible in the question settings or the browser address bar URL).
@@ -38,7 +38,7 @@ Common ways to find it:
 
 Once you find it, you will replace QID116 in the example code with your stimuli question’s actual ID.
 
-### Step 4:Get your Replit URL (what the iframe points to)
+### Step 3.4:Get your Replit URL (what the iframe points to)
 Your iframe must point to the public web URL of your running Replit app.
 1. Open your Replit project.
 2. Click **Run**.
@@ -48,7 +48,7 @@ You will paste this URL into the iframe src.
 
 Important: The iframe points to the Replit app URL, not to filenames like `frontend.html` or `backend.py`.
 
-### Step 5: Add the iframe question in Qualtrics
+### Step 3.5: Add the iframe question in Qualtrics
 1. Add a Descriptive Text question where you want the chatbot to appear.
 2. Click the text box → Rich Content Editor.
 3. Switch to HTML View (the <> icon).
@@ -63,7 +63,7 @@ Important: The iframe points to the Replit app URL, not to filenames like `front
 </iframe>
 ```
 
-5. Configuration
+### Step 3.6: Configuration
 * Replace URL: Change your-repl-name.username.repl.co with your actual Replit webview URL.
 * Replace QID: Change QID116 to the specific Qualtrics Question ID that holds the stimuli text.
 
