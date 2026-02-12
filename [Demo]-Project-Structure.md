@@ -54,8 +54,10 @@ Survey metadata, including `participant_id` and `response_id`, were recorded as 
 
 RepLit
 | **Storage** | Local CSV logging (inside Replit) |
+
 | **Hosting** | Replit (Free tier supported) |
 
 AWS
 | **Storage** | S3 |
+
 | **Hosting** | EC2 |
