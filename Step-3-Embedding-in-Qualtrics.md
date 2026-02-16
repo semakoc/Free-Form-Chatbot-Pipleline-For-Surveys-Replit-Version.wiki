@@ -15,7 +15,7 @@ Qualtrics needs values to send into the chatbot. The simplest way is to use Embe
    * participant_id
    * response_id
 5. Set the values:
-   * If you already have a participant ID from recruitment software, set `participant_id` to that value (often via piped text).
+   * If you already have a participant ID from recruitment software, set `participant_id` to that value (often via piped text). Use the format -- ${e://Field/participant_id} -- where if you are piping in an ID from, for instance, Prolific, you will change participant_id to PROLIFIC_ID or whatever your associated identifier is.
    * Set response_id to Qualtrics’ built-in Response ID using piped text:
 `response_id = ${e://Field/ResponseID}`
 6. Click Apply Flow.
