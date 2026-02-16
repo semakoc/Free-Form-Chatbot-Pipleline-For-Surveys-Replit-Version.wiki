@@ -56,7 +56,7 @@ Important: The iframe points to the Replit app URL, not to filenames like `front
 
 ```html
 <iframe
-  src="[insert URL]?participant_id=${e://Field/participant_id}&response_id=${e://Field/ResponseID}&stimuli=${q://QID116/ChoiceGroup/SelectedChoices}"
+  src="[insert URL]?participant_id=${e://Field/participant_id}&response_id=${e://Field/ResponseID}&stimuli=${q://[INSERT QID]/ChoiceGroup/SelectedChoices}"
   width="100%"
   height="700"
   style="border:1px solid #ccc; border-radius:8px;">
