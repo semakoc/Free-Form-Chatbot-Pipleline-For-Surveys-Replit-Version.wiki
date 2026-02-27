@@ -3,7 +3,7 @@
 
 For the workshop only you can use the OpenAI API Key 
 
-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
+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
 
 
 This project requires an OpenAI API key to run. The API key allows the chatbot to send messages to the OpenAI model.
