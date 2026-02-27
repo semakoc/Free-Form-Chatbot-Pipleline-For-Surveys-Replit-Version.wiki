@@ -27,7 +27,7 @@ Qualtrics needs values to send into the chatbot. The simplest way is to use Embe
 2. Go to Survey Flow.
 3. Click Add a New Element Here → choose Embedded Data.
 4. Add these fields (exact names recommended):
-   * `participant_id` = For the purposes of the survey, leave blank
+   * `participant_id` = For the purposes of the demo, leave blank
    * `response_id` = ResponseId (reserved variable set by Qualtrics).
    * `stimuli` = Piped responses from the your stimuli question
 
