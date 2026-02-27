@@ -5,6 +5,16 @@ You can embed the chatbot in a Qualtrics survey using an iframe. Qualtrics will 
 
 To connect survey metadata (like participant ID and response ID) to your chat logs, Qualtrics passes values into the chatbot through the iframe URL.
 
+```html
+<iframe
+  src="[insert URL]?participant_id=${e://Field/participant_id}&response_id=${e://Field/ResponseID}&stimuli=${q://[INSERT QID]/ChoiceGroup/SelectedChoices}"
+  width="100%"
+  height="700"
+  style="border:1px solid #ccc; border-radius:8px;">
+</iframe>
+```
+
+
 ### Step 3.1: Create the Qualtrics feilds (particpant_id and response_id)
 Qualtrics needs values to send into the chatbot. The simplest way is to use Embedded Data.
 
