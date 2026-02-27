@@ -27,12 +27,13 @@ Qualtrics needs values to send into the chatbot. The simplest way is to use Embe
 2. Go to Survey Flow.
 3. Click Add a New Element Here → choose Embedded Data.
 4. Add these fields (exact names recommended):
-   * `participant_id` -- if you are using an external recruitment service (i.e., Prolific), each participant's unique identifier (i.e., their PID) will be sent to Qualtrics using a URL query string. (If you look in an url and see this pattern -- ?term=value -- that is a URL query string). For the purposes of the demo, leave this blank. In your own research, you will want to change `participant_id` to match the query string set by your recruitment platform (i.e., Prolific uses PROLIFIC_PID). Make sure to match the capitalization, as case matters with Python. You must change the following line of code in frontend.html to match the new URL query string (i.e., following the example with Prolific, you would change the string in the get method to: urlParams.get("PROLIFIC_ID")).
+   * `participant_id` = For the purposes of the survey, leave blank
+   * `response_id` = ResponseId (reserved variable set by Qualtrics).
+   * `stimuli` = Piped responses from the your stimuli question
+
+If you are using an external recruitment service (i.e., Prolific), each participant's unique identifier (i.e., their PID) will be sent to Qualtrics using a URL query string. (If you look in an url and see this pattern -- ?term=value -- that is a URL query string). For the purposes of the demo, leave this blank. In your own research, you will want to change `participant_id` to match the query string set by your recruitment platform (i.e., Prolific uses PROLIFIC_PID). Make sure to match the capitalization, as case matters with Python. You must change the following line of code in frontend.html to match the new URL query string (i.e., following the example with Prolific, you would change the string in the get method to: urlParams.get("PROLIFIC_ID")).
 
 <img width="1204" height="56" alt="image" src="https://github.com/user-attachments/assets/3e9b9b40-1a33-499b-8629-d9359955b08a"/>
-
-    * `response_id` = ResponseId (reserved variable set by Qualtrics).
-    * `stimuli` = Piped responses from the your stimuli question
 
 5. Click Apply Flow.
 
