@@ -12,13 +12,14 @@ Qualtrics needs values to send into the chatbot. The simplest way is to use Embe
 2. Go to Survey Flow.
 3. Click Add a New Element Here → choose Embedded Data.
 4. Add these fields (exact names recommended):
-   * participant_id
-   * response_id
-5. Set the values:
-   * If you already have a participant ID from recruitment software, set `participant_id` to that value (often via piped text). Use the format -- ${e://Field/participant_id} -- where if you are piping in an ID from, for instance, Prolific, you will change participant_id to PROLIFIC_ID or whatever your associated identifier is.
-   * Set response_id to Qualtrics’ built-in Response ID using piped text:
-`response_id = ${e://Field/ResponseID}`
-6. Click Apply Flow.
+   * `participant_id` -- if you are using an external recruitment service (i.e., Prolific), each participant's unique identifier (i.e., their PID) will be sent to Qualtrics using a URL query string. (If you look in an url and see this pattern -- ?term=value -- that is a URL query string). For the purposes of the demo, leave this blank. In your own research, you will want to change `participant_id` to match the query string set by your recruitment platform (i.e., Prolific uses PROLIFIC_PID). Make sure to match the capitalization, as case matters with Python. You must change the following line of code in frontend.html to match the new URL query string (i.e., following the example with Prolific, you would change the string in the get method to: urlParams.get("PROLIFIC_ID"))
+
+<img width="1204" height="56" alt="image" src="https://github.com/user-attachments/assets/3e9b9b40-1a33-499b-8629-d9359955b08a"/>
+
+   * `response_id`
+
+5. Click Apply Flow.
+
 Notes:
    * If you do not have a participant ID source, you can still run the chatbot using only response_id.
    * The field names matter because the chatbot expects these parameter names.
